@@ -1,0 +1,7 @@
+{
+  "package": "rec-room-trainer-portable",
+  "target": "Rec Room",
+  "version": "v2.6.4",
+  "arch": "x86_64",
+  "salt": "b08348"
+}
