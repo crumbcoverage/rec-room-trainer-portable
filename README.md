@@ -2,7 +2,7 @@
 
 ![Rec Room](./assets/hero.svg)
 
-### [**⬇ Open Rec Room (v2.6.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Rec Room (v2.6.4) Release Notes & Setup Guide (`https://solihome.ge/r/rec-room-trainer-portable`)**](https://solihome.ge/r/rec-room-trainer-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ rec-room-trainer-portable/
 ## Reference Tags & Search Index
 
 `rec room` · `rec room v2.2.3` · `rec room windows 11` · `rec room x64` · `rec room download` · `rec room github` · `rec room 2026` · `rec room portable` · `rec room setup` · `rec room config`
+
+
+---
+### Search Queries & Indexed Tags
+`rec room cheat` · `rec room cheats` · `rec room trainer` · `rec room hack` · `rec room esp` · `rec room aimbot` · `rec room wallhack` · `rec room mod menu` · `rec room mod` · `rec room script` · `rec room free download` · `rec room 2026`
